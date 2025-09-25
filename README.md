@@ -8,10 +8,15 @@ Linux Helper Toolkit to aplikacja desktopowa dla systemów Linux (np. Arch Linux
 
 ## Instalacja
 git clone https://github.com/xPaJaCx/linux-helper-toolkit.git
+
 cd linux-helper-toolkit
+
 mkdir build && cd build
+
 cmake ..
+
 make
+
 ./lhtk
 
 ### Wymagania
